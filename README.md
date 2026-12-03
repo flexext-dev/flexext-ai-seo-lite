@@ -16,6 +16,17 @@ composer require flexext/flexext-ai-seo-lite
 php craft plugin/install flexext-ai-seo-lite
 ```
 
+
+## Craft 5 Control Panel Screenshots
+
+### Craft 5 Control Panel — AI SEO & /llms.txt Live Preview
+
+![Craft 5 Control Panel — AI SEO & /llms.txt Live Preview](screenshots/01-ai-seo-lite-dashboard.png)
+
+### Craft 5 Control Panel — Plugin Settings & Discovery Headers
+
+![Craft 5 Control Panel — Plugin Settings & Discovery Headers](screenshots/02-ai-seo-lite-settings.png)
+
 ## Need Full AI Agent Negotiation, MCP Server Cards & Bot Analytics?
 
 Upgrade to **[FlexExt AI SEO & Agent Readiness Pro](https://flexext.dev/en-gb/product/craft-cms-ai-seo-agent-readiness-pro)** for:
