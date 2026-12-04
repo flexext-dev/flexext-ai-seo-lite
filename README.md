@@ -1,37 +1,49 @@
+![FlexExt AI SEO & llms.txt Lite for Craft CMS 4 & 5](screenshots/01-ai-seo-lite-dashboard.png)
+
 # FlexExt AI SEO & llms.txt Lite for Craft CMS 4 & 5
 
-Lightweight, zero-bloat AI Search & GEO discovery starter plugin for **Craft CMS 4.5+ and Craft CMS 5.x**.
+![Platform](https://img.shields.io/badge/Platform-Craft%20CMS%204.5%2B%20%26%205.x-1d4ed8) ![Version](https://img.shields.io/badge/Release-v1.0.2-059669) ![License](https://img.shields.io/badge/License-MIT-0f172a) [![Upgrade to Pro](https://img.shields.io/badge/Pro%20Edition-%2479%20%28-20%25%20UPGRADE20%29-f59e0b)](https://flexext.dev/en-gb/product/craft-cms-ai-seo-agent-readiness-pro?utm_source=github&utm_medium=readme&utm_campaign=flexext-ai-seo-lite&tracking=gh_flexext_ai_seo_lite)
 
-## Included Free Features (MIT License)
+Free MIT-licensed Craft CMS 4 & 5 plugin generating dynamic `/llms.txt` Markdown feeds & AI search discovery headers for ChatGPT, Claude & Perplexity.
 
-- **Dynamic `/llms.txt` Endpoint:** Automatically generates a clean Markdown index of up to 50 live Craft CMS Entries for the active site handle (`OAI-SearchBot`, `ClaudeBot`, `PerplexityBot`, `Google-Extended`).
-- **HTTP Discovery Header:** Injects `Link: </llms.txt>; rel="llms-txt"` on public HTML responses so AI crawlers discover your Markdown index automatically.
-- **Base `Schema.org` JSON-LD Graph:** Injects clean `WebSite` + `Organization` JSON-LD metadata on public HTML pages when not already present.
-- **Control Panel Preview & Scanner Shortcut:** Live `/llms.txt` preview inside Craft CP plus 1-click verification via the free [FlexExt AI Website Checker](https://aichecker.flexext.dev/).
+## Quick Links
+
+- **Commercial Pro Edition ($79):** **[FlexExt AI SEO & Agent Readiness Pro for Craft CMS 4 & 5](https://flexext.dev/en-gb/product/craft-cms-ai-seo-agent-readiness-pro?utm_source=github&utm_medium=readme&utm_campaign=flexext-ai-seo-lite&tracking=gh_flexext_ai_seo_lite)** *(use coupon **`UPGRADE20`** for **20% OFF**)*
+- **Latest Release Download:** [GitHub Releases (`v1.0.2`)](https://github.com/flexext-dev/flexext-ai-seo-lite/releases/latest)
+- **Free AI Search & `/llms.txt` Website Scanner:** [aichecker.flexext.dev](https://aichecker.flexext.dev/?utm_source=github&utm_medium=readme&utm_campaign=flexext-ai-seo-lite)
+
+## Free vs Pro Feature Comparison
+
+| Feature / Capability | Free Edition (This Repo) | Commercial Pro Edition |
+|---|---|---|
+| **Automated `/llms.txt` Markdown Index & CP Live Preview** | Included (MIT Free) | **Included + `/llms-full.txt` full multi-site Markdown export** |
+| **HTTP Discovery Headers & AI Bot Rules** | Standard discovery header | **RFC 8288 `Link` headers + Cloudflare AI Content Signals** |
+| **Content-Negotiated Markdown (`Accept: text/markdown`)** | Not included | **On-the-fly Markdown rendering for entries & Craft Commerce** |
+| **WebMCP / `.well-known` Agent Manifests & IndexNow** | Not included | **Automated `.well-known/webmcp.json` + IndexNow & GSC pinging** |
+| **Multi-Site & Craft Commerce Product Feed Integration** | Primary site sections | **Full multi-site + Craft Commerce SKU/price/stock feeds** |
+
+![Plugin Configuration Preview](screenshots/02-ai-seo-lite-settings.png)
 
 ## Installation
 
+Install via Composer:
 ```bash
 composer require flexext/flexext-ai-seo-lite
 php craft plugin/install flexext-ai-seo-lite
 ```
 
+## Upgrade to Pro — Save 20% with Coupon `UPGRADE20`
 
-## Craft 5 Control Panel Screenshots
+Need unlimited rules, enterprise integrations, automated updates, and direct developer support? Upgrade anytime to **[FlexExt AI SEO & Agent Readiness Pro for Craft CMS 4 & 5](https://flexext.dev/en-gb/product/craft-cms-ai-seo-agent-readiness-pro?utm_source=github&utm_medium=readme&utm_campaign=flexext-ai-seo-lite&tracking=gh_flexext_ai_seo_lite)** ($79) on **[FlexExt.dev](https://flexext.dev/?utm_source=github&utm_medium=readme&utm_campaign=flexext-ai-seo-lite&tracking=gh_flexext_ai_seo_lite)**.
 
-### Craft 5 Control Panel — AI SEO & /llms.txt Live Preview
+> **GitHub Community Discount:** Apply promo code **`UPGRADE20`** at checkout on [flexext.dev](https://flexext.dev/?utm_source=github&utm_medium=readme&utm_campaign=flexext-ai-seo-lite&tracking=gh_flexext_ai_seo_lite) for **20% OFF** any Pro extension or All-Access Bundle.
 
-![Craft 5 Control Panel — AI SEO & /llms.txt Live Preview](screenshots/01-ai-seo-lite-dashboard.png)
+## Support & Community
 
-### Craft 5 Control Panel — Plugin Settings & Discovery Headers
+- **Direct Support & Contact:** [flexext.dev/en-gb/information/contact](https://flexext.dev/en-gb/information/contact?utm_source=github&utm_medium=readme&utm_campaign=flexext-ai-seo-lite&tracking=gh_flexext_ai_seo_lite)
+- **Discord Developer Handle:** `@flexext`
+- **All Open-Source Repos:** [github.com/flexext-dev](https://github.com/flexext-dev)
 
-![Craft 5 Control Panel — Plugin Settings & Discovery Headers](screenshots/02-ai-seo-lite-settings.png)
+## License
 
-## Need Full AI Agent Negotiation, MCP Server Cards & Bot Analytics?
-
-Upgrade to **[FlexExt AI SEO & Agent Readiness Pro](https://flexext.dev/en-gb/product/craft-cms-ai-seo-agent-readiness-pro)** for:
-- `Accept: text/markdown` HTTP content negotiation (`Vary: Accept`) converting any Craft HTML page into token-efficient Markdown (~80% fewer tokens)
-- Full `/llms-full.txt` knowledge base export with custom field extraction
-- `/.well-known/mcp/server-card.json` (Model Context Protocol) + live read-only Entry search endpoint & Google A2A `/.well-known/agent-card.json`
-- Real-time AI Crawler Traffic Analytics & selective 403 Training Bot Blocker (14 AI crawler signatures)
-- Live Craft 5 Sandbox Demo: [https://demo.flexext.dev/craft/](https://demo.flexext.dev/craft/)
+Released under the **MIT** open-source license. Copyright (c) FlexExt.dev.
